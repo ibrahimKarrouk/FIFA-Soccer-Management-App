@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/FIFA-Soccer-Management-App/static/css/main.61be2911.css",
+    "main.js": "/FIFA-Soccer-Management-App/static/js/main.c095595f.js",
+    "static/media/barlow-condensed-latin-800-italic.woff2": "/FIFA-Soccer-Management-App/static/media/barlow-condensed-latin-800-italic.1b019b41e3965ff247b6.woff2",
+    "static/media/manrope-latin-wght-normal.woff2": "/FIFA-Soccer-Management-App/static/media/manrope-latin-wght-normal.aa8014e2e2d3ab4a2895.woff2",
+    "static/media/manrope-latin-ext-wght-normal.woff2": "/FIFA-Soccer-Management-App/static/media/manrope-latin-ext-wght-normal.7dfefd096c1a6049ef5f.woff2",
+    "static/media/manrope-cyrillic-wght-normal.woff2": "/FIFA-Soccer-Management-App/static/media/manrope-cyrillic-wght-normal.7b6c33f1ec6800c13609.woff2",
+    "static/media/manrope-greek-wght-normal.woff2": "/FIFA-Soccer-Management-App/static/media/manrope-greek-wght-normal.8f48e21b56db364bf6c9.woff2",
+    "static/media/manrope-vietnamese-wght-normal.woff2": "/FIFA-Soccer-Management-App/static/media/manrope-vietnamese-wght-normal.327a0227397374ad2b5a.woff2",
+    "static/media/manrope-extra-wght-normal.woff2": "/FIFA-Soccer-Management-App/static/media/manrope-extra-wght-normal.c6ad6510da2c4cb0ea36.woff2",
+    "static/media/manrope-cyrillic-ext-wght-normal.woff2": "/FIFA-Soccer-Management-App/static/media/manrope-cyrillic-ext-wght-normal.8a4081708a884e931d5f.woff2",
+    "index.html": "/FIFA-Soccer-Management-App/index.html",
+    "main.61be2911.css.map": "/FIFA-Soccer-Management-App/static/css/main.61be2911.css.map",
+    "main.c095595f.js.map": "/FIFA-Soccer-Management-App/static/js/main.c095595f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.61be2911.css",
+    "static/js/main.c095595f.js"
+  ]
+}
